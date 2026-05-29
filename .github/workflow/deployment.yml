@@ -1,4 +1,4 @@
-name: Fast Deployment Pipeline
+name: Docker Minishop
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
